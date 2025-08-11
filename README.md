@@ -1,4 +1,4 @@
-# Supplier–Company Marketplace: 1‑Week MVP (README‑Ready)
+# Supplier–Company Marketplace: 1‑Week MVP
 
 *Version* 0.2 · *Date* 2025‑08‑11
 
